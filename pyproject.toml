@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinyml-logistic-regression"
+version = "0.1.0"
+description = "Logistic regression with an int8 fixed-point inference path for small embedded targets"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["tinyml_logistic"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
